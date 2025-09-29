@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omphemetse – Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Inline CSS -->
+<style>
+/* Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Poppins', sans-serif;
+line-height: 1.6;
+color: #333;
+background: #f4f4f4;
+}
+
+header.site-header {
+background: #222;
+color: #fff;
+padding: 20px;
+text-align: center;
+}
+
+.logo {
+font-size: 1.5rem;
+font-weight: 600;
+color: #fff;
+text-decoration: none;
+}
+
+nav {
+margin-top: 15px;
+}
+
+nav ul {
+list-style: none;
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+
+nav a {
+color: #fff;
+text-decoration: none;
+font-weight: 500;
+}
+
+nav a:hover {
+color: #ff9800;
+}
+
+.hero {
+padding: 50px 20px;
+background: #333;
+color: #fff;
+text-align: center;
+}
+
+.hero h1 {
+font-size: 2.5rem;
+margin-bottom: 10px;
+}
+
+.hero p {
+margin-bottom: 20px;
+}
+
+.btn {
+display: inline-block;
+padding: 10px 20px;
+background: #ff9800;
+color: #fff;
+border: none;
+text-decoration: none;
+font-weight: 600;
+border-radius: 4px;
+}
+
+.btn:hover {
+background: #e68900;
+}
+
+main {
+padding: 40px 20px;
+max-width: 1000px;
+margin: auto;
+}
+
+section.section {
+margin-bottom: 50px;
+}
+
+h2 {
+font-size: 2rem;
+margin-bottom: 20px;
+text-align: center;
+}
+
+.card {
+background: #fff;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 6px;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.site-footer {
+background: #222;
+color: #fff;
+text-align: center;
+padding: 20px;
+margin-top: 40px;
+}
+
+/* Contact form */
+form {
+display: grid;
+gap: 15px;
+}
+
+label {
+display: flex;
+flex-direction: column;
+font-weight: 500;
+}
+
+input, textarea {
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 4px;
+font-family: inherit;
+font-size: 1rem;
+}
+
+button {
+cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+nav ul {
+flex-direction: column;
+gap: 10px;
+}
+
+.hero h1 {
+font-size: 2rem;
+}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="#">Omphemetse</a>
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Frontend Developer</h1>
+<p>I build clean, responsive websites with HTML, CSS, and JavaScript.</p>
+<a href="#projects" class="btn">View Projects</a>
+</section>
+
+<main>
+<section id="about" class="section">
+<h2>About</h2>
+<p>It has been evident that a strong online presence is essential for indaviduals and organisations alike. Our business designs websites for you to make professional business sites, with minimal effort your website could be up in seconds!</p>
+</section>
+
+<section id="projects" class="section">
+<h2>Projects</h2>
+<article class="card">
+<h3>Portfolio Website</h3>
+<p>Responsive layout with accessible navigation.</p>
+</article>
+<article class="card">
+<h3>Shop UI Mock</h3>
+<p>Grid-based product gallery with filters.</p>
+</article>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact</h2>
+<form id="contactForm" novalidate>
+<label>Name <input type="text" id="name" required minlength="2"></label>
+<label>Email <input type="email" id="email" required></label>
+<label>Message <textarea id="message" required minlength="10"></textarea></label>
+<button type="submit" class="btn">Send</button>
+</form>
+</section>
+</main>
+
+<footer class="site-footer">
+<p>&copy; 2025 Omphemetse. All rights reserved.</p>
+</footer>
+</body>
+</html>
